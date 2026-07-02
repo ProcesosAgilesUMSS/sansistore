@@ -325,15 +325,13 @@ export default function ProfileView() {
 		);
 	}
 
-	// --- LÓGICA DE ROLES ---
-	const showMisDirecciones = true; // Todo usuario autenticado puede tener direcciones
-	const showMisPedidos =
-		profile.roles.length === 0 ||
-		profile.roles.some((r) => ["comprador", "admin"].includes(r));
-	const showCalificacionMensajero =
-		profile.roles.includes("mensajero") || profile.roles.includes("admin");
-	const isMensajero =
-		profile.roles.includes("mensajero") || profile.roles.includes("admin");
+    const showMisDirecciones = profile.roles.length === 0 || profile.roles.includes('comprador') || profile.roles.includes('admin');
+    
+    const showMisPedidos = profile.roles.length === 0 || profile.roles.some(r => ['comprador', 'admin'].includes(r));
+    
+    const showCalificacionMensajero = profile.roles.includes('mensajero') || profile.roles.includes('admin');
+    
+    const isMensajero = profile.roles.includes('mensajero') || profile.roles.includes('admin');
 
 	return (
 		<>
