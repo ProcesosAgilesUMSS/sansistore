@@ -49,7 +49,9 @@ async function mirrorDocumentToDefaultEmulator(
             signal: AbortSignal.timeout(1000),
           }
         );
-      } catch {}
+      } catch {
+        return;
+      }
     })
   );
 }
@@ -290,7 +292,7 @@ test.describe('Cart - Carrito', () => {
 
     await page.goto('/logout');
 
-    await expect(page).toHaveURL('/login');
+    await expect(page).toHaveURL('/iniciar-sesion');
     await page.goto('/me');
     await expect(page.getByText('No autenticado')).toBeVisible();
 
@@ -315,7 +317,7 @@ test.describe('Cart - Carrito', () => {
 
     await page.goto('/logout');
 
-    await expect(page).toHaveURL('/login');
+    await expect(page).toHaveURL('/iniciar-sesion');
 
     await loginWithEmail(page, 'carlos.docente@est.umss.edu');
 
@@ -326,10 +328,12 @@ test.describe('Cart - Carrito', () => {
   test('should allow non-logged user to add items to cart', async ({
     page,
   }) => {
-    await page.goto('/productos/leche-pil-natural-900-ml');
+    await page.goto('/productos/leche-pil-natural-900-ml', {
+      waitUntil: 'domcontentloaded',
+    });
     await expect(
-      page.locator('h1').filter({ hasText: 'Leche PIL Natural 900 ml' })
-    ).toBeVisible();
+      page.getByRole('heading', { name: /Leche PIL Natural 900 ml/ })
+    ).toBeVisible({ timeout: 15_000 });
     await expect(page.getByText('Disponible', { exact: true })).toBeVisible();
     await page.getByRole('button', { name: 'Agregar al carrito' }).click();
 

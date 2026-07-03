@@ -2,14 +2,12 @@ import { useState, useEffect } from 'react';
 import {
   ChevronDown,
   ShoppingBag,
+  ShoppingCart,
   Menu,
   X,
   LogOut,
   Moon,
   Sun,
-  MapPin,
-  Settings,
-  Package,
   User as UserIcon,
 } from 'lucide-react';
 import { signOut, onAuthStateChanged } from 'firebase/auth';
@@ -46,31 +44,31 @@ const applyTheme = (theme: ThemeMode) => {
 function CartButton() {
   const totalUnits = useStore(cartTotalUnits);
   const isAnimating = useStore(cartAnimating);
-  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     initCartStore();
-    setMounted(true);
   }, []);
 
   return (
     <a
       href="/carrito"
-      aria-label={`Carrito, ${mounted ? totalUnits : 0} unidades`}
-      className="relative transition-all text-text-light opacity-[0.60] hover:text-primary hover:opacity-100"
+      aria-label={`Carrito, ${totalUnits} unidades`}
+      className="relative inline-flex items-center justify-center transition-all text-text-light opacity-[0.60] hover:text-primary hover:opacity-100"
     >
-      <ShoppingBag
+      <ShoppingCart
         size={18}
         className={`transition-all duration-300 ease-out ${isAnimating ? 'text-primary opacity-100 scale-105' : ''
           }`}
       />
-      <span
-        key={totalUnits}
-        className={`absolute -top-1 -right-1 text-[9px] w-3.5 h-3.5 rounded-full flex items-center justify-center font-bold border border-primary bg-primary text-bg-dark transition-transform duration-300 ease-out ${isAnimating ? 'scale-110' : 'scale-100'
-          }`}
-      >
-        {mounted ? (totalUnits > 99 ? '99+' : totalUnits) : 0}
-      </span>
+      {totalUnits > 0 && (
+        <span
+          key={totalUnits}
+          className={`absolute -top-1.5 -right-2 min-w-4 h-4 px-1 rounded-full flex items-center justify-center text-[10px] leading-none font-bold bg-primary text-white ring-2 ring-(--theme-bg) transition-transform duration-300 ease-out ${isAnimating ? 'scale-110' : 'scale-100'
+            }`}
+        >
+          {totalUnits > 99 ? '99+' : totalUnits}
+        </span>
+      )}
     </a>
   );
 }
@@ -81,8 +79,17 @@ export default function Navbar() {
   const [userRoles, setUserRoles] = useState<string[]>([]);
   const [authError, setAuthError] = useState<string | null>(null);
   const [authReady, setAuthReady] = useState(false);
-  const [theme, setTheme] = useState<ThemeMode>('light');
-  const [themeReady, setThemeReady] = useState(false);
+  const [theme, setTheme] = useState<ThemeMode>(() => {
+    if (typeof window === 'undefined') return 'light';
+
+    const savedTheme = window.localStorage.getItem(THEME_STORAGE_KEY) as ThemeMode | null;
+    return (
+      savedTheme ||
+      (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light')
+    );
+  });
+  const themeReady = true;
+  const [themeAnimating, setThemeAnimating] = useState(false);
   const [profileMenuOpen, setProfileMenuOpen] = useState(false);
   const [roles, setRoles] = useState<string[]>([]);
   const [currentPath, setCurrentPath] = useState('');
@@ -98,10 +105,14 @@ export default function Navbar() {
     };
   }, []);
 
-  const isActive = (href: string) =>
-    href === '/'
+  const isActive = (href: string, match?: string) => {
+    // 'match' permite marcar activa una sección con varias rutas hermanas
+    // (ej. Ordenes apunta a /seller/created-orders pero abarca todo /seller/*).
+    const base = match ?? href;
+    return base === '/'
       ? currentPath === '/'
-      : currentPath === href || currentPath.startsWith(href + '/');
+      : currentPath === base || currentPath.startsWith(base + '/');
+  };
 
   useEffect(() => {
     const unsub = onAuthStateChanged(auth, async (u) => {
@@ -136,17 +147,10 @@ export default function Navbar() {
   const canAccessCourier = userRoles.includes('mensajero');
 
   useEffect(() => {
-    const savedTheme = window.localStorage.getItem(
-      THEME_STORAGE_KEY
-    ) as ThemeMode | null;
-    const currentTheme =
-      savedTheme ||
-      (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
-    if (currentTheme !== theme) {
-      setTheme(currentTheme);
-    }
-    setThemeReady(true);
-  }, [theme]);
+    if (!themeAnimating) return;
+    const timeoutId = window.setTimeout(() => setThemeAnimating(false), 560);
+    return () => window.clearTimeout(timeoutId);
+  }, [themeAnimating]);
 
   //HU #159: registrar LOGOUT antes de cerrar sesión
   //Solo se agregó el registro del acceso
@@ -172,7 +176,7 @@ export default function Navbar() {
           clearLocalCart();
           clearLocalFavorites();
           signOut(auth)
-            .then(() => { window.location.href = '/login'; })
+            .then(() => { window.location.href = '/iniciar-sesion'; })
             .catch(console.error);
         });
     } else {
@@ -180,13 +184,14 @@ export default function Navbar() {
       clearLocalCart();
       clearLocalFavorites();
       signOut(auth)
-        .then(() => { window.location.href = '/login'; })
+        .then(() => { window.location.href = '/iniciar-sesion'; })
         .catch(console.error);
     }
   };
 
   const toggleTheme = () => {
     const nextTheme = theme === 'dark' ? 'light' : 'dark';
+    setThemeAnimating(true);
     applyTheme(nextTheme);
     setTheme(nextTheme);
   };
@@ -211,7 +216,7 @@ export default function Navbar() {
               <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary text-white shadow-sm shadow-primary/30 transition-transform group-hover:scale-105 group-active:scale-95">
                 <ShoppingBag size={17} strokeWidth={2.4} />
               </span>
-              <span className="font-display font-black tracking-tight text-[18px] leading-none text-text-light">
+              <span className="font-display font-black tracking-tight text-lg leading-none text-text-light">
                 Sansi<span className="text-primary">Store</span>
               </span>
             </a>
@@ -220,7 +225,7 @@ export default function Navbar() {
             <div className="hidden md:flex items-center gap-8 whitespace-nowrap">
               {[
                 { label: 'Productos', href: '/productos', reqComprador: true },
-                { label: 'Ordenes', href: '/seller/created-orders', reqVendedor: true },
+                { label: 'Ordenes', href: '/seller/created-orders', match: '/seller', reqVendedor: true },
                 { label: 'Inventario', href: '/inventory', reqOperadorInv: true },
                 { label: 'Entregas', href: '/courier', reqMensajero: true },
                 { label: 'Admin', href: '/admin', reqAdmin: true },
@@ -234,13 +239,13 @@ export default function Navbar() {
                   return true;
                 })
                 .map((item) => {
-                  const active = isActive(item.href);
+                  const active = isActive(item.href, item.match);
                   return (
                     <a
                       key={item.label}
                       href={item.href}
                       aria-current={active ? 'page' : undefined}
-                      className={`relative text-[13px] font-semibold tracking-[0.02em] transition-all hover:text-primary ${
+                      className={`relative text-sm font-semibold tracking-[0.02em] transition-all hover:text-primary ${
                         active
                           ? 'text-primary opacity-100 after:absolute after:-bottom-4.5 after:left-0 after:right-0 after:h-0.5 after:bg-primary after:rounded-full'
                           : 'text-text-light opacity-[0.60] hover:opacity-100'
@@ -256,29 +261,35 @@ export default function Navbar() {
             <div className="flex items-center gap-3 shrink-0">
               {/* CART */}
               {showCompradorFeatures && <CartButton />}
-              {authReady && user && showCompradorFeatures && (
-                <a
-                  href="/location"
-                  className="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-primary/40 px-3 py-1.5 text-[12px] font-semibold text-primary transition-all hover:bg-primary hover:text-white hover:border-primary"
-                >
-                  <MapPin size={13} />
-                  Mis direcciones
-                </a>
-              )}
 
               {/* THEME */}
               <button
                 type="button"
                 aria-label="Cambiar tema"
                 onClick={toggleTheme}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-primary/40 text-primary transition-all hover:border-primary hover:opacity-100"
+                className={`inline-flex h-8 w-8 items-center justify-center rounded-full border border-primary/40 text-primary transition-all duration-300 hover:border-primary hover:opacity-100 ${
+                  themeAnimating ? 'theme-toggle-pulse' : ''
+                }`}
               >
-                <span className="relative flex h-[18px] w-[18px] items-center justify-center">
-                  {themeReady && theme === 'dark' ? (
-                    <Moon className="h-[18px] w-[18px]" />
-                  ) : (
-                    <Sun className="h-[18px] w-[18px]" />
-                  )}
+                <span
+                  className={`relative flex h-[18px] w-[18px] items-center justify-center ${
+                    themeAnimating ? 'theme-toggle-nudge' : ''
+                  }`}
+                >
+                  <Sun
+                    className={`absolute h-[18px] w-[18px] transition-all duration-[420ms] ease-out ${
+                      themeReady && theme === 'dark'
+                        ? 'scale-[0.65] -rotate-45 opacity-0'
+                        : 'scale-100 rotate-0 opacity-100'
+                    }`}
+                  />
+                  <Moon
+                    className={`absolute h-[18px] w-[18px] transition-all duration-[420ms] ease-out ${
+                      themeReady && theme === 'dark'
+                        ? 'scale-100 rotate-0 opacity-100'
+                        : 'scale-[0.65] rotate-45 opacity-0'
+                    }`}
+                  />
                 </span>
               </button>
 
@@ -301,7 +312,7 @@ export default function Navbar() {
                           className="w-7 h-7 rounded-full object-cover"
                         />
                       )}
-                      <span className="hidden sm:inline max-w-35 truncate text-[13px] text-text-light opacity-70">
+                      <span className="hidden sm:inline max-w-35 truncate text-sm text-text-light opacity-70">
                         {user.displayName}
                       </span>
                       <ChevronDown
@@ -318,8 +329,8 @@ export default function Navbar() {
                       >
                         <a
                           role="menuitem"
-                          href="/me"
-                          className="flex items-center gap-2 px-4 py-2.5 text-[13px] font-semibold text-text-light opacity-70 transition-colors hover:bg-border-light/40 hover:text-primary hover:opacity-100"
+                          href="/mi-perfil"
+                          className="flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-text-light opacity-70 transition-colors hover:bg-border-light/40 hover:text-primary hover:opacity-100"
                         >
                           <UserIcon size={14} />
                           Mi Perfil
@@ -329,26 +340,17 @@ export default function Navbar() {
                           <a
                             role="menuitem"
                             href="/courier"
-                          className="flex items-center gap-2 px-4 py-2.5 text-[13px] font-semibold text-text-light opacity-70 transition-colors hover:bg-border-light/40 hover:text-primary hover:opacity-100"
+                          className="flex items-center gap-2 px-4 py-2.5 text-sm font-semibold text-text-light opacity-70 transition-colors hover:bg-border-light/40 hover:text-primary hover:opacity-100"
                           >
                             Mensajero
                           </a>
                         )}
 
-                        <a
-                          role="menuitem"
-                          href="/edit-profile"
-                          className="flex items-center gap-2 px-4 py-2.5 text-[13px] font-semibold text-text-light opacity-70 transition-colors hover:bg-border-light/40 hover:text-primary hover:opacity-100"
-                        >
-                          <Settings size={14} />
-                          Editar Datos Personales
-                        </a>
-
                         <button
                           type="button"
                           role="menuitem"
                           onClick={handleLogout}
-                          className="flex w-full items-center gap-2 px-4 py-2.5 text-left text-[13px] font-semibold text-text-light opacity-70 transition-colors hover:bg-border-light/40 hover:text-primary hover:opacity-100"
+                          className="flex w-full items-center gap-2 px-4 py-2.5 text-left text-sm font-semibold text-text-light opacity-70 transition-colors hover:bg-border-light/40 hover:text-primary hover:opacity-100"
                         >
                           <LogOut size={14} />
                           Cerrar sesión
@@ -358,8 +360,8 @@ export default function Navbar() {
                   </div>
                 ) : (
                   <a
-                    href="/login"
-                    className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-1.5 text-[13px] font-semibold text-white transition-all hover:brightness-110 active:scale-95"
+                    href="/iniciar-sesion"
+                    className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-1.5 text-sm font-semibold text-white transition-all hover:brightness-110 active:scale-95"
                   >
                     <UserIcon size={15} />
                     Iniciar sesión
@@ -368,7 +370,11 @@ export default function Navbar() {
 
               {/* MOBILE */}
               <button
-                className="md:hidden text-text-light opacity-60 hover:text-primary"
+                className={`md:hidden inline-flex h-9 w-9 items-center justify-center rounded-full border transition-all ${
+                  menuOpen
+                    ? 'border-primary/40 bg-primary/10 text-primary'
+                    : 'border-transparent text-text-light opacity-60 hover:border-border-light hover:text-primary hover:opacity-100'
+                }`}
                 onClick={() => setMenuOpen(!menuOpen)}
               >
                 {menuOpen ? <X size={18} /> : <Menu size={18} />}
@@ -378,10 +384,12 @@ export default function Navbar() {
 
           {/* MOBILE MENU */}
           {menuOpen && (
-            <div className="md:hidden py-3 flex flex-col gap-3 border-t border-border-light">
+            <div className="mobile-nav-reveal md:hidden border-t border-border-light py-3">
+              <div className="rounded-2xl border border-border-light bg-card-bg-light/80 p-3 shadow-lg shadow-black/5 backdrop-blur-sm">
+                <div className="flex flex-col gap-2">
               {[
                 { label: 'Productos', href: '/productos', reqComprador: true },
-                { label: 'Ordenes', href: '/seller/created-orders', reqVendedor: true },
+                { label: 'Ordenes', href: '/seller/created-orders', match: '/seller', reqVendedor: true },
                 { label: 'Inventario', href: '/inventory', reqOperadorInv: true },
                 { label: 'Entregas', href: '/courier', reqMensajero: true },
                 { label: 'Admin', href: '/admin', reqAdmin: true },
@@ -395,17 +403,17 @@ export default function Navbar() {
                   return true;
                 })
                 .map((item) => {
-                  const active = isActive(item.href);
+                  const active = isActive(item.href, item.match);
                   return (
                     <a
                       key={item.label}
                       href={item.href}
                       aria-current={active ? 'page' : undefined}
-                      className={`text-[13px] font-semibold tracking-[0.02em] transition-all hover:text-primary ${
+                      className={`rounded-xl px-3 py-2 text-sm font-semibold tracking-[0.02em] transition-all ${
                         active
-                          ? 'text-primary opacity-100'
-                          : 'text-text-light opacity-[0.55] hover:opacity-100'
-                      }`}
+                          ? 'bg-primary/10 text-primary shadow-sm shadow-primary/10'
+                          : 'text-text-light opacity-[0.65] hover:bg-secondary-bg-light hover:text-primary hover:opacity-100'
+                       }`}
                     >
                       {item.label}
                     </a>
@@ -415,50 +423,36 @@ export default function Navbar() {
               {/* CORRECCIÓN: Quitamos showCompradorFeatures de aquí */}
               {user && (
                 <>
+                  <div className="my-1 h-px bg-border-light" />
                   <a
-                    href="/me"
-                    className="text-[13px] font-semibold text-primary opacity-90 transition-all hover:opacity-100"
+                    href="/mi-perfil"
+                    className="rounded-xl px-3 py-2 text-sm font-semibold text-primary opacity-90 transition-all hover:bg-primary/10 hover:opacity-100"
                   >
                     Mi Perfil
                   </a>
 
-                  {/* Restringimos "Mis direcciones" solo a compradores */}
-                  {showCompradorFeatures && (
-                    <a
-                      href="/location"
-                      className="text-[13px] font-semibold text-primary opacity-90 transition-all hover:opacity-100"
-                    >
-                      Mis direcciones
-                    </a>
-                  )}
-
                   {canAccessCourier && (
                     <a
                       href="/courier"
-                      className="text-[13px] font-semibold text-primary opacity-90 transition-all hover:opacity-100"
+                      className="rounded-xl px-3 py-2 text-sm font-semibold text-primary opacity-90 transition-all hover:bg-primary/10 hover:opacity-100"
                     >
                       Mensajero
                     </a>
                   )}
 
-                  <hr className="border-border-light my-0.5" />
-
-                  <a
-                    href="/edit-profile"
-                    className="text-[13px] font-semibold text-text-light opacity-[0.55] transition-all hover:text-primary hover:opacity-100"
-                  >
-                    Editar Datos Personales
-                  </a>
+                  <hr className="my-1 border-border-light" />
 
                   <button
                     type="button"
                     onClick={handleLogout}
-                    className="text-left text-[13px] font-semibold text-text-light opacity-[0.55] transition-all hover:text-primary hover:opacity-100"
+                    className="rounded-xl px-3 py-2 text-left text-sm font-semibold text-text-light opacity-[0.65] transition-all hover:bg-secondary-bg-light hover:text-primary hover:opacity-100"
                   >
                     Cerrar sesión
                   </button>
                 </>
               )}
+                </div>
+              </div>
             </div>
           )}
         </div>

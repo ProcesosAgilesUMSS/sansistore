@@ -491,11 +491,12 @@
 - **Today:** Apoyar a los equipos en la migración de los colores hardcodeados a los tokens y validar que las pantallas cumplan el estándar de header/footer y ancho.
 - **Blockers:** n/a.
 
+
 # 06/18/2026
 
 ## Castro Tejada Steven Lisandro
-- **Yesterday:**
-- **Today:**
+- **Yesterday:** Realicé el seguimiento y validación de las Pull Requests fusionadas (#670, #674) en la rama main.
+- **Today:** Audité el código de la vista unificada `/me` en producción (v1.3.0), identifiqué discrepancias en el Navbar y en la visibilidad de roles para "Mis direcciones", abrí la issue de bug #686 para el Sprint 5 y creé la rama local `fix/locations-navbar-role-visibility`.
 - **Blockers:** n/a.
 
 ## Gutierrez Hinojosa Jhon Deymar
@@ -514,6 +515,88 @@
 * **Blockers:** n/a.
 
 ## Velasquez Vela Marcos
-- **Yesterday:**
-- **Today:**
+- **Yesterday:** Unifiqué y rediseñé el sistema de UI del proyecto (centralización de la fuente Inter y agregado de tokens de color claro/oscuro en `global.css`), mejoré el header (`Navbar.tsx`) y footer (`Footer.tsx`) con diseño responsivo, y abrí y planifiqué las issues de tareas de alinear todas las pantallas del sistema (#616 a #623) con el nuevo estándar de `UI.md`.
+- **Today:** Apoyé a los demás equipos de desarrollo en la migración de colores hardcodeados a los tokens y verifiqué la consistencia visual y responsiva de las nuevas secciones en `/me`.
+- **Blockers:** n/a.
+
+
+# 06/23/2026
+
+## Castro Tejada Steven Lisandro
+- **Yesterday:** Aporté ideas y tarjetas al tablero de retrospectiva de Sprint 4 del equipo Divinity Minds (en la herramienta Trello), documentando lecciones aprendidas sobre pruebas de integración con Playwright e hidratación de componentes.
+- **Today:** Realicé la limpieza y depuración de 19 ramas remotas de seguimiento en GitHub ya fusionadas en main (pertenecientes a otros equipos y al nuestro), asociadas a los Pull Requests #561, #562, #639, #668, #670, #672, #674, #676, #679, #680, #681 y #688.
+- **Blockers:** n/a.
+
+## Gutierrez Hinojosa Jhon Deymar
+- **Yesterday:** Llene con ideas al tablero de trello para el retrospective del sprint4 y actualice el status de las historias del sprint 3.
+- **Today:** Revisar historias del sprint 4 para confirmar que no tienen bugs.
+- **Blockers:** Algunas historias no tienen un pr linkeado.
+
+## Merudia Calderon Dayeza
+- **Yesterday:*Participé en la reunión de Retrospectiva del equipo para el Sprint 4 en Trello*
+- **Today:*Revisaré las HUs que quedaron pendientes en el entorno de QA para este mismo sprint.*
+- **Blockers:** n/a.
+
+## Merino Vidal Mateo Alejandro
+- **Yesterday:** Aporté ideas y acuerdos al tablero de retrospective del Sprint 4 en Trello y realicé una revisión funcional de la aplicación, validando los flujos principales e identificando posibles mejoras.
+- **Today:** Revisaré las historias de usuario del Sprint 4 y daré seguimiento a los bugs reportados para validar su estado y las correcciones aplicadas.
+- **Blockers:** n/a.
+
+## Velasquez Vela Marcos
+- **Yesterday:** Avancé en el rediseño de la interfaz de inicio de sesión sin tarjetas, el diseño con barra lateral de la sección de perfil y la consolidación de la pantalla de ubicaciones para unificarla en un solo componente master-detail.
+- **Today:** Completé el rediseño de inicio de sesión (`LoginPage.tsx`, `/iniciar-sesion`) con restricción estricta de Google Auth a cuentas `@umss.edu`; implementé el nuevo layout responsivo de perfil con barra lateral y cargadores skeleton (`ProfileView.tsx`, `/mi-perfil`); unifiqué la vista de ubicaciones (`LocationSection.tsx`, `/ubicaciones`) eliminando los modales encadenados; añadí animaciones al carrito y un banner interactivo y cerrable para el emulador de Firebase.
+- **Blockers:** n/a.
+
+# 06/25/2026
+
+## Castro Tejada Steven Lisandro
+- **Yesterday:** Implementé la nueva home pública de SansiStore en `/`, conecté la transición hacia `/productos`, ajusté la lógica de carruseles destacados y refiné la selección de productos para ofertas, populares, novedades y categorías. El trabajo quedó reflejado principalmente en las HUs #707, #708 y #709 junto con las tasks #711, #712 y #713.
+- **Today:** Además dejé preparada la entrega técnica de esta rama para revisión, documentando el alcance en las issues del Sprint 5 y consolidando todo en el PR #715 hacia `main`.
+- **Today:** Revisar visualmente la home y consolidar cualquier ajuste final de UX o criterios de selección.
+- **Blockers:** n/a.
+
+## Gutierrez Hinojosa Jhon Deymar
+- **Yesterday:** Corregí y estabilicé los tests automatizados afectados por los cambios en home, catálogo, perfil, favoritos, courier y pedidos, hasta dejar verde la ejecución principal de Playwright. Este trabajo quedó asociado sobre todo a la task #714.
+- **Today:** Dar seguimiento a la estabilidad de las pruebas y apoyar en cualquier ajuste adicional de CI/CD.
+- **Blockers:** n/a.
+
+## Merino Vidal Mateo Alejandro
+- **Yesterday:** Participé como representante del equipo en la reunión del día, comuniqué los puntos tratados al grupo y ayudé a coordinar el seguimiento interno de las tareas relacionadas con la entrega.
+- **Today:** Continuar apoyando en la coordinación del equipo y en el seguimiento de acuerdos posteriores a la reunión.
+- **Blockers:** n/a.
+
+## Merudia Calderon Dayeza
+- **Yesterday:** Revisé las historias de usuario implementadas por el equipo, validando su planteamiento, separación funcional y coherencia con los criterios definidos para el sprint; la revisión se centró especialmente en las HUs #707, #708, #709 y #710.
+- **Today:** Continuar con la revisión de HUs pendientes y apoyar en la validación funcional de lo entregado.
+- **Blockers:** n/a.
+
+## Velasquez Vela Marcos
+- **Yesterday:** Implementé nuevos tests automatizados para los flujos impactados por la nueva home, los carruseles destacados y la transición hacia el catálogo, fortaleciendo la cobertura e2e del módulo de tienda. Este trabajo se relaciona principalmente con la task #714.
+- **Today:** Revisar la cobertura restante y apoyar en la validación final de los flujos automatizados.
+- **Blockers:** n/a.
+
+# 06/30/2026
+## Castro Tejada Steven Lisandro
+- **Yesterday:** Pulí múltiples interacciones de UI a lo largo de la tienda: animaciones de favoritos y del corazón, hover del footer y redes, animación del theme toggle, menú móvil del header e interacciones de filtros del catálogo. También mejoré la edición en línea del perfil, los campos de contacto y el comportamiento de las tarjetas de ubicación (selección de tipo, ubicación por defecto y CTA oculto durante la edición móvil).
+- **Today:** Alineé los límites de los campos del perfil con las pruebas de validación y corregí incidencias de lint en detalle de producto, catálogo y header, dejando la rama estable para revisión.
+- **Blockers:** n/a.
+
+## Gutierrez Hinojosa Jhon Deymar
+- **Yesterday:** Actualicé los selectores rotos de Playwright y ajusté tiempos de espera en transiciones para estabilizar la suite de pruebas.
+- **Today:** Ejecutar regresión completa en los flujos críticos del admin (productos, inventario, pedidos) y verificar que la pipeline pase verde antes del merge.
+- **Blockers:** n/a.
+
+### Merudia Calderon Dayeza
+- **Yesterday:** Revisé funcionalmente el PR #734 (admin UI) y validé los criterios de aceptación de las mejoras de perfil y catálogo, verificando coherencia en la navegación del nuevo sidebar.
+- **Today:** Realizar pruebas de los cambios de UI (edición de perfil, filtros y animaciones) y dejar el approval funcional para los PRs del sprint.
+- **Blockers:** n/a.
+
+## Merino Vidal Mateo Alejandro
+- **Yesterday:** Participé en la daily sync y comuniqué los avances del equipo; coordiné la revisión de los PRs #715 y #734 .
+- **Today:** Dar seguimiento a la integración de los PRs y apoyar en la resolución de comentarios de código.
+- **Blockers:** n/a.
+
+## Velasquez Vela Marcos
+- **Yesterday:** Estandaricé la UI del panel de administración: rediseñé el menú lateral para que quede integrado y fijo, unifiqué el ancho de contenido y los títulos de sección, suavicé la apertura/cierre de los grupos del sidebar y corregí el scroll y el footer. Trabajo consolidado en el PR #734 (*feature/ui-improvements*).
+- **Today:** Recorrí con Playwright cada subsección de Órdenes, Inventario, Entregas y Admin para estandarizar encabezados, eliminar dobles títulos y cards redundantes, agregar el fallback de imágenes en inventario y corregir un error de hidratación; además llevé el mismo menú lateral a Órdenes e Inventario y tomé Productos como referencia de diseño.
 - **Blockers:** n/a.

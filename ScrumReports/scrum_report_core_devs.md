@@ -314,9 +314,9 @@
   - **Blockers:**   
 
   ## Rios Quiruchi Edney Jhojan
-  - **Yesterday:**    
-  - **Today:**        
-  - **Blockers:**     
+  - **Yesterday:**    Revisar el flujo que se tiene hasta ahora y el funcionamiento en general para encontrar bugs.
+  - **Today:**        Analizar la HU #69 sobre diferencias entre stock físico y stock registrado en el sistema.
+  - **Blockers:**     Ninguno
 
   ## Sejas Arze Eddy
   - **Yesterday:**    
@@ -324,9 +324,9 @@
   - **Blockers:**     
 
   ## Soliz Moya Alejandra
-  - **Yesterday:**    
-  - **Today:**        
-  - **Blockers:**     
+  - **Yesterday:**    Colaboré con ajustes de interfaz en las vistas de inventario.
+  - **Today:**        Revisar los requerimientos de la US 52
+  - **Blockers:**     ninguno
 
 
 # ##############
@@ -343,9 +343,9 @@
   - **Blockers:**   
 
   ## Rios Quiruchi Edney Jhojan
-  - **Yesterday:**    
-  - **Today:**        
-  - **Blockers:**     
+  - **Yesterday:**    Avanzar con el análisis de la US #69 sobre diferencias entre stock físico y stock registrado.
+  - **Today:**        Ayudar en la implementación de la HU #50 de alertas de stock mínimo.
+  - **Blockers:**     Ninguno
 
   ## Sejas Arze Eddy
   - **Yesterday:**    
@@ -353,9 +353,9 @@
   - **Blockers:**     
 
   ## Soliz Moya Alejandra
-  - **Yesterday:**    
-  - **Today:**        
-  - **Blockers:**     
+  - **Yesterday:**    Revisar los requerimientos de la US 68
+  - **Today:**        Avanzar con el disenio de la US 56 para su posterior desarrollo
+  - **Blockers:**     ninguno
 
 
 # ##############
@@ -372,9 +372,9 @@
   - **Blockers:**   
 
   ## Rios Quiruchi Edney Jhojan
-  - **Yesterday:**    
-  - **Today:**        
-  - **Blockers:**     
+  - **Yesterday:**    Ayudar en la implementación de la HU #50 de alertas de stock mínimo.
+  - **Today:**        Se termino de realizar las alertas de stock minimo
+  - **Blockers:**     No tenia una idea clara sobre como se deberian de mostrar las alertas
 
   ## Sejas Arze Eddy
   - **Yesterday:**    
@@ -382,9 +382,9 @@
   - **Blockers:**     
 
   ## Soliz Moya Alejandra
-  - **Yesterday:**    
-  - **Today:**        
-  - **Blockers:**     
+  - **Yesterday:**    Revisar la US 56 y definir que deberia de realizarse
+  - **Today:**        Mejorar el disenio del toast de alerta de stock minimo
+  - **Blockers:**     ninguno
 
 
 
@@ -393,6 +393,125 @@
 # 06/16/2026   #
   ## Gonza Rojas Willian D.
   - **Yesterday:**    Se corrigio el bug del orden de PEDIDOS DEVUELTOS, primero la ENTRADA y luego la SALIDA.
+  - **Today:**        Se revisó el flujo de estados de una orden
+  - **Blockers:**     Ninguno
+
+  ## Llanos Villarroel Vania F.
+  - **Yesterday:**  
+  - **Today:**      
+  - **Blockers:**   
+
+  ## Rios Quiruchi Edney Jhojan
+  - **Yesterday:**    Aprobar Pull Requests del avance realizado.
+  - **Today:**        Revisar el flujo nuevamente.
+  - **Blockers:**     Ninguno.
+
+  ## Sejas Arze Eddy
+  - **Yesterday:**    
+  - **Today:**        
+  - **Blockers:**     
+
+  ## Soliz Moya Alejandra
+  - **Yesterday:**    Revisar el flujo completo de la parte del operador en busca de bugs de la US 56.
+  - **Today:**        No se encontro ningun bug en la US 56.
+  - **Blockers:**     Ninguno.
+
+
+
+
+# ##############
+# Daily Report #
+# 06/18/2026   #
+  ## Gonza Rojas Willian D.
+  - **Yesterday:**    Se revisó el flujo de estados de una orden y se refactorizo los colores y letras, diseño de modales
+  - **Today:**        Se refactorizó diseño de letras y colores.
+  - **Blockers:**     Ninguno
+
+  ## Llanos Villarroel Vania F.
+  - **Yesterday:**  
+  - **Today:**      
+  - **Blockers:**   
+
+  ## Rios Quiruchi Edney Jhojan
+  - **Yesterday:**    Aprobando Pull Requests pendientes hacia la rama Main.
+  - **Today:**        Refactorización de código y eliminación de console logs.
+  - **Blockers:**     Ninguno.
+
+  ## Sejas Arze Eddy
+  - **Yesterday:**    
+  - **Today:**        
+  - **Blockers:**     
+
+  ## Soliz Moya Alejandra
+  - **Yesterday:**    Revisión de los nuevos diseños de modales propuestos.
+  - **Today:**        Testing exploratorio de interfaz en las vistas recién refactorizadas.
+  - **Blockers:**     
+
+
+# ##############
+# Daily Report #
+# 06/23/2026   #
+  ## Gonza Rojas Willian D.
+  - **Yesterday:**    Se reviso el flujo de estados, detectando duplicidad en stockReserved
+  - **Today:**        Se corrigieron algunos bugs, datos comentados en Seccion de Mis Empaques
+  - **Blockers:**     Ninguno
+
+  ## Llanos Villarroel Vania F.
+  - **Yesterday:**  
+  - **Today:**      
+  - **Blockers:**   
+
+  ## Rios Quiruchi Edney Jhojan
+  - **Yesterday:**    Ayudando a rastrear el origen de la duplicidad en stockReserved en el front.
+  - **Today:**        Sesión de pair programming para limpiar componentes no utilizados.
+  - **Blockers:**     Ninguno.
+
+  ## Sejas Arze Eddy
+  - **Yesterday:**    
+  - **Today:**        
+  - **Blockers:**     
+
+  ## Soliz Moya Alejandra
+  - **Yesterday:**    Revisando casos de prueba sobre la vista de Mis Empaques.
+  - **Today:**        Arreglar bug de visualizacion de boton 
+  - **Blockers:**     Ninguno
+
+
+# ##############
+# Daily Report #
+# 06/25/2026   #
+  ## Gonza Rojas Willian D.
+  - **Yesterday:**    Se coordino con los demas grupos para revisar el flujo de estados y Walkthrough
+  - **Today:**        Se encontro un problema de duplicidad por parte de Ventas o Delivery, stockReserved en estado DEVUELTO
+  - **Blockers:**     Ninguno
+
+  ## Llanos Villarroel Vania F.
+  - **Yesterday:**  
+  - **Today:**      
+  - **Blockers:**   
+
+  ## Rios Quiruchi Edney Jhojan
+  - **Yesterday:**    Revisión de la secuencia del Walkthrough.
+  - **Today:**        Apoyando en el testing de la resolución del bug de duplicidad de stockReserved.
+  - **Blockers:**     Ninguno.
+
+  ## Sejas Arze Eddy
+  - **Yesterday:**    
+  - **Today:**        
+  - **Blockers:**     
+
+  ## Soliz Moya Alejandra
+  - **Yesterday:**    Preparación del guion y flujo ideal para la presentación del Walkthrough.
+  - **Today:**        Testing final del escenario crítico de Ventas con el estado DEVUELTO antes de la entrega.
+  - **Blockers:**     Ninguno.
+
+
+
+# ##############
+# Daily Report #
+# 06/29/2026   #
+  ## Gonza Rojas Willian D.
+  - **Yesterday:**    Se revisó el walkthroug, alguien corrigió el problema de duplicidad de stockReserved
   - **Today:**        
   - **Blockers:**     
 
@@ -402,7 +521,7 @@
   - **Blockers:**   
 
   ## Rios Quiruchi Edney Jhojan
-  - **Yesterday:**    
+  - **Yesterday:**    Eliminar algunos comentarios que no aportaban nada.
   - **Today:**        
   - **Blockers:**     
 
@@ -412,8 +531,7 @@
   - **Blockers:**     
 
   ## Soliz Moya Alejandra
-  - **Yesterday:**    
+  - **Yesterday:**    Buscar posibles bugs en la pagina
   - **Today:**        
   - **Blockers:**     
-
 

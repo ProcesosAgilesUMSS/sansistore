@@ -490,3 +490,129 @@
 - **Yesterday:** Empece el desarrollo de la HU 570 liberar disponibilidad
 - **Today:** Continuar con la implementación de la HU para este sprint.
 - **Blockers:** None.
+
+## 18-06-2026
+
+### José Daniel Virreira Rufino
+- **Yesterday:** Implementé la HU correspondiente al Sprint, trabajé parcialmente como QA para validar que las funcionalidades de mis compañeros trabajen de la manera más correcta posible.
+- **Today:** Terminé con la implementación y revisión de las funcionalidades para este Sprint 4. Toca preparar toda la información y datos necesarios para la demo de mañana viernes.
+- **Blockers:** Necesitaríamos que más equipos también validen nuestros avances, tal como pasó en el grupo de Whatsapp.
+
+### Efrain Peralta Felipe 
+- **Yesterday:** ver qué debería considerar para la implementación de mi hu.
+- **Today:** Terminé con la implementación de mi hu para este sprint.
+- **Blockers:** None.
+
+### Adrián Said Andrade Medina
+- **Yesterday:** Implementé mi HU correspondiente al Sprint 4.
+- **Today:** Verificar que todo funcione correctamente antes de la demo de mañana.
+- **Blockers:** None.
+
+### Bruno Salcedo Cadiz
+- **Yesterday:** Termine de implementar mi HU 570 para el sprint 4
+- **Today:** Preparar la presentacion de mi HU para la demo
+- **Blockers:** None.
+
+### Jhoel Gustavo Aiza Arce
+- **Yesterday (17/06):** 
+  - Corrección del bug en la HU #568: se ajustó el guardado del motivo de rechazo desde la vista de detalle del pedido (`/delivery/order/ID_DEL_PEDIDO`).
+  - Se actualizó el PR #646 con los cambios solicitados por Daniel.
+- **Today (18/06):** 
+  - La HU #568 fue completada y el PR #646 ha sido aprobado. Se espera el merge a `main` para el cierre del Sprint 4.
+  - Preparación de la demo del Sprint 4.
+- **Blockers:** None.
+
+***
+
+# Sprint 5
+
+## 23-06-2026
+
+### José Daniel Virreira Rufino
+- **Yesterday:** Trabajé en corregir problemas de responsive en diferentes pantallas del mensajero.
+- **Today:** Participaré en el Sprint Retrospective y atenderé a la reunión para saber cuáles son las siguientes actividades.
+- **Blockers:** No estamos seguros de qué vamos a hacer este siguiente sprint.
+
+### Efrain Peralta Felipe
+- **Yesterday:** Revise si habia algun bug.
+- **Today:** Participaré en el Sprint Retrospective.
+- **Blockers:** None.
+
+### Bruno Salcedo Cadiz
+- **Yesterday:** Probe el correcto funcionamiento de mi HU en el flujo de trabajo
+- **Today:** Participaré en el Sprint Retrospective.
+- **Blockers:** None.
+### Adrián Said Andrade Medina
+- **Yesterday:** Revisé el estado de mis HUs asignadas y verifiqué que no quedaran bugs pendientes en mi flujo de trabajo.
+- **Today:** Participaré en el Sprint Retrospective
+- **Blockers:** None.
+
+### Jhoel Gustavo Aiza Arce
+- **Yesterday:** Revisión final del PR #646 y verificación de que la HU #568 esté completamente integrada en `main`.
+- **Today:** Participación en el Sprint Retrospective para analizar los resultados del Sprint 4 y definir mejoras para el próximo sprint.
+- **Blockers:** None.
+
+## 25-06-2026
+
+### José Daniel Virreira Rufino
+- **Yesterday:** Mantuve contacto con el lider del grupo de CoreDevs para ver cómo ayudar en el problema de stock dentro de la aplicación
+- **Today:** Participaré en la reunión planeatada y comunicaré las inquietudes que existen en el equipo.
+- **Blockers:** Aún no se está seguro de qué haremos en este Sprint ni que es lo que se debe presentar en la demo final.
+
+### Jhoel Gustavo Aiza Arce
+- **Yesterday (24/06):** 
+  - Participación en la reunión con el equipo para definir el plan del nuevo sprint.
+  - Propuesta de reparto de tareas para la revisión de stock y documentación interactiva.
+  - La tarea de documentación quedó en espera hasta que el ingeniero defina el alcance y formato.
+- **Today (25/06):** 
+  - Esperar definiciones del ingeniero sobre el alcance de la documentación interactiva.
+  - Participación en la reunión general de revisión de equipos.
+- **Blockers:** Pendiente de confirmación del ingeniero sobre el formato y alcance de la documentación.
+
+### Efrain Peralta Felipe 
+- **Yesterday:** revise la parte del vendedor
+- **Today:** continuaré con la revisión de la parte del vendor.
+- **Blockers:** None.
+
+### Bruno Salcedo Cadiz
+- **Yesterday:** Participe en la revision general del equipo y estuve pendiente de las definiciones para el nuevo sprint.
+- **Today:** Continuare apoyando en la revision de funcionalidades y en la coordinacion de pendientes del equipo.
+- **Blockers:** None.
+
+### Adrian Said Andrade Medina
+- **Yesterday:** Revise el estado de las funcionalidades relacionadas a delivery y los posibles ajustes necesarios para la demo.
+- **Today:** Continuare validando el flujo del mensajero y apoyare en la revision de pendientes del sprint.
+- **Blockers:** None.
+
+## 30-06-2026
+
+### José Daniel Virreira Rufino
+- **Yesterday:** Trabajé con CoreDevs (William) para revisar el problema del stock presente en la aplicación. Revise nuestros componentes de mensajero y les dí mejoras responsive.
+- **Today:** Seguir en contacto con los equipos de inventario y administración para poder ver que toda la aplicaicoón este funcionando correctamente.
+- **Blockers:** None.
+
+### Efrain Peralta Felipe
+- **Yesterday:** Probe el flujo completo.
+- **Today:** seguir probando algunos apartados del sistema.
+- **Blockers:** None.
+
+### Jhoel Gustavo Aiza Arce
+- **Yesterday:** 
+  - Finalización del prototipo de guía interactiva (walkthrough) para la sección de delivery, como propuesta de documentación no tradicional.
+  - El prototipo fue desplegado en Vercel y compartido con el equipo para recibir feedback.
+  - Se propuso la implementación de la guía a nivel general, pero en votación con todos los grupos se decidió no implementarla por falta de tiempo.
+- **Today:** 
+  - Estar atento al feedback del prototipo y posibles observaciones del equipo.
+  - Cierre de actividades del sprint y preparación para la demo.
+- **Blockers:** None.
+
+### Bruno Salcedo Cadiz
+- **Yesterday:** Probee el happy path y añadi datos para pruebas
+- **Today:** Ver como los datos que añadi se guardan correctamente
+- **Blockers:** None.
+
+### Adrian Said Andrade Medina
+- **Yesterday:** Revise el codigo en busca de bugs
+- **Today:** Particpare en la reunion.
+- **Blockers:** None.
+-
