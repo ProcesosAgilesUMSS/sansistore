@@ -628,3 +628,8 @@
 - **Yesterday:** Probe el happy path
 - **Today:** seguir revisando con otros datos.
 - **Blockers:** None.
+
+### Bruno Salcedo Cadiz
+- **Yesterday:** Probe el sistema en conjunto con el happy path
+- **Today:** Ayudar a mi compañeros preparando la demo
+- **Blockers:** None.
