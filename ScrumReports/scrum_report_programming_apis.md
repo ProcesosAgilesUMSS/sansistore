@@ -623,3 +623,8 @@
 - **Yesterday:** Me coordiné con William para seguir probando la aplicación y prepararnos para la demo final del viernes.
 - **Today:** Participaré en la demo mostrando el happy path como cierre del desarrollo del proyecto.
 - **Blockers:** None.
+
+### Efrain Peralta Felipe
+- **Yesterday:** Probe el happy path
+- **Today:** seguir revisando con otros datos.
+- **Blockers:** None.
