@@ -621,3 +621,8 @@
 - **Yesterday:** Revisé funcionalmente las actividades pendientes del sprint para confirmar que los flujos del sistema quedaran consistentes antes del cierre.
 - **Today:** Apoyar en la revisión funcional final de staging, validar detalles de presentación de actividades y colaborar en la depuración/eliminación de ramas que ya quedaron cerradas tras los merges del sprint.
 - **Blockers:** n/a.
+
+## Velasquez Vela Marcos
+- **Yesterday:** Revisé el estado final de las integraciones del equipo y confirmé el contexto técnico necesario para el cierre de sprint y la salida del release.
+- **Today:** Coordinar el pase de staging desde `main` hacia `production`, apoyar en la generación del release final y realizar la limpieza de ramas ya fusionadas o cerradas para dejar el repositorio ordenado.
+- **Blockers:** n/a.
