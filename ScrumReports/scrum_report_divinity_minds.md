@@ -600,3 +600,29 @@
 - **Yesterday:** Estandaricé la UI del panel de administración: rediseñé el menú lateral para que quede integrado y fijo, unifiqué el ancho de contenido y los títulos de sección, suavicé la apertura/cierre de los grupos del sidebar y corregí el scroll y el footer. Trabajo consolidado en el PR #734 (*feature/ui-improvements*).
 - **Today:** Recorrí con Playwright cada subsección de Órdenes, Inventario, Entregas y Admin para estandarizar encabezados, eliminar dobles títulos y cards redundantes, agregar el fallback de imágenes en inventario y corregir un error de hidratación; además llevé el mismo menú lateral a Órdenes e Inventario y tomé Productos como referencia de diseño.
 - **Blockers:** n/a.
+
+# 07/03/2026
+## Castro Tejada Steven Lisandro
+- **Yesterday:** Realicé una revisión general del cierre del Sprint 5 del equipo Divinity Minds, contrastando lo integrado recientemente en `main`, el estado de los entregables y la preparación final de la documentación del proyecto en DeepWiki: https://deepwiki.com/ProcesosAgilesUMSS/sansistore.
+- **Today:** Me encargaré de consolidar la documentación final en DeepWiki, apoyar la validación global previa al pase de `main` a `production`, revisar el release del cierre y dejar listos los últimos detalles de la presentación de actividades.
+- **Blockers:** n/a.
+
+## Gutierrez Hinojosa Jhon Deymar
+- **Yesterday:** Revisé el estado reciente de la aplicación y de los flujos automatizados para asegurar que el código integrado en `main` esté listo para la salida final.
+- **Today:** Ejecutar validaciones finales en staging, revisar el estado de CI y apoyar en la verificación técnica previa al pase de `main` a `production`.
+- **Blockers:** n/a.
+
+## Merino Vidal Mateo Alejandro
+- **Yesterday:** Refiné la revisión de lo realizado por el equipo Divinity Minds en el Project de SansiStore para Sprint 5, ordenando el estado de actividades, entregables y seguimiento de cierre.
+- **Today:** Apoyar en la consolidación de los pasos finales para la presentación, verificando que el avance del sprint y las actividades del equipo queden correctamente resumidos y listos para exposición.
+- **Blockers:** n/a.
+
+## Merudia Calderon Dayeza
+- **Yesterday:** Revisé funcionalmente las actividades pendientes del sprint para confirmar que los flujos del sistema quedaran consistentes antes del cierre.
+- **Today:** Apoyar en la revisión funcional final de staging, validar detalles de presentación de actividades y colaborar en la depuración/eliminación de ramas que ya quedaron cerradas tras los merges del sprint.
+- **Blockers:** n/a.
+
+## Velasquez Vela Marcos
+- **Yesterday:** Revisé el estado final de las integraciones del equipo y confirmé el contexto técnico necesario para el cierre de sprint y la salida del release.
+- **Today:** Coordinar el pase de staging desde `main` hacia `production`, apoyar en la generación del release final y realizar la limpieza de ramas ya fusionadas o cerradas para dejar el repositorio ordenado.
+- **Blockers:** n/a.
