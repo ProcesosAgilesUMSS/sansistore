@@ -616,3 +616,10 @@
 - **Today:** Particpare en la reunion.
 - **Blockers:** None.
 -
+
+## 02-07-2026
+
+### José Daniel Virreira Rufino
+- **Yesterday:** Me coordiné con William para seguir probando la aplicación y prepararnos para la demo final del viernes.
+- **Today:** Participaré en la demo mostrando el happy path como cierre del desarrollo del proyecto.
+- **Blockers:** None.
