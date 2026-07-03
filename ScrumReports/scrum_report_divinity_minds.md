@@ -616,3 +616,8 @@
 - **Yesterday:** Refiné la revisión de lo realizado por el equipo Divinity Minds en el Project de SansiStore para Sprint 5, ordenando el estado de actividades, entregables y seguimiento de cierre.
 - **Today:** Apoyar en la consolidación de los pasos finales para la presentación, verificando que el avance del sprint y las actividades del equipo queden correctamente resumidos y listos para exposición.
 - **Blockers:** n/a.
+
+## Merudia Calderon Dayeza
+- **Yesterday:** Revisé funcionalmente las actividades pendientes del sprint para confirmar que los flujos del sistema quedaran consistentes antes del cierre.
+- **Today:** Apoyar en la revisión funcional final de staging, validar detalles de presentación de actividades y colaborar en la depuración/eliminación de ramas que ya quedaron cerradas tras los merges del sprint.
+- **Blockers:** n/a.
