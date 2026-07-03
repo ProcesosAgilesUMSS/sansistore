@@ -611,3 +611,8 @@
 - **Yesterday:** Revisé el estado reciente de la aplicación y de los flujos automatizados para asegurar que el código integrado en `main` esté listo para la salida final.
 - **Today:** Ejecutar validaciones finales en staging, revisar el estado de CI y apoyar en la verificación técnica previa al pase de `main` a `production`.
 - **Blockers:** n/a.
+
+## Merino Vidal Mateo Alejandro
+- **Yesterday:** Refiné la revisión de lo realizado por el equipo Divinity Minds en el Project de SansiStore para Sprint 5, ordenando el estado de actividades, entregables y seguimiento de cierre.
+- **Today:** Apoyar en la consolidación de los pasos finales para la presentación, verificando que el avance del sprint y las actividades del equipo queden correctamente resumidos y listos para exposición.
+- **Blockers:** n/a.
