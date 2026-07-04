@@ -601,3 +601,36 @@ por las dudas que se tienen.
 * **Yesterday:** Revisé las funcionalidades desarrolladas y apoyé en la comprobación de posibles fallos del sistema.
 * **Today:** Seguir realizando pruebas, validar correcciones y apoyar en la revisión final del proyecto.
 * **Blockers:** No tener tareas asignadas directamente en GitHub, pero colaboré revisando y probando funcionalidades.
+
+
+# Daily Reports - Team 3 Webspire 03/07/2026
+
+## Dayana Saleth Ortuño Guzmán
+
+* **Yesterday:** Revisar los cambios de UI que se hicieron en el sistema para familiarizarme.
+* **Today:** Revisar si algunos cambios afectaron algunas funcionalidades.
+* **Blockers:** none.
+
+## María Victoria Grageda Vallejos
+
+* **Yesterday:** Ejecuté el happy path y verifiqué el correcto funcionamiento del sistema SansiStore.
+* **Today:** Ayudar a mi equipo con la revisión de funcionalidades.
+* **Blockers:** none.
+
+## Jose Brandon Pinedo Gonzales
+
+* **Yesterday:** Realicé pruebas sobre los flujos principales para verificar que los cambios recientes no afectaran el funcionamiento del sistema.
+* **Today:** Continuaré validando las funcionalidades con los últimos cambios implementados y reportaré cualquier inconveniente encontrado.
+* **Blockers:** none.
+
+## Juan Daniel Vasquez Casana
+
+* **Yesterday:** Revisé el comportamiento de las funcionalidades principales después de los cambios recientes para asegurar su correcto funcionamiento.
+* **Today:** Ejecutaré pruebas adicionales en distintos escenarios para confirmar la estabilidad de la aplicación.
+* **Blockers:** none.
+
+## Alejandro Torrico Quispe
+
+* **Yesterday:** Validé diferentes flujos del sistema para comprobar que las modificaciones recientes no introdujeran errores.
+* **Today:** Apoyaré en la revisión de funcionalidades pendientes y realizaré una última verificación general del sistema.
+* **Blockers:** none.
