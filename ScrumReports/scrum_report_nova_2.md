@@ -547,3 +547,32 @@
 - **Yesterday:** Empece a trabajar en el backend de la hu 725.
 - **Today:** Trabaje en el backend de la hu 725 y ver configuraciones necesarias sobre firestore 
 - **Blockers:** none
+
+# 02/07/2026
+
+# Daily Report - Team 5 - Nova 2.0
+
+## Fidel Vasquez Carata
+- **Yesterday:** empece a testear el fronted de la hu #725
+- **Today:** trabaje en la integracion de la hu #725 y que sea subido correctamente a la rama main
+- **Blockers:** n/a.
+
+## Dylan Coca Beltran 
+- **Yesterday:** hice pruebas al backend de la hu 725 y vi los indexes de firebase
+- **Today:** hice un ultimo test a la hu y me fije que funcionara correctamente
+- **Blockers:** none
+
+## Jherlan Marcelo Calero Sardan
+- **Yesterday:** Hice la integracion de la parte del dashboard con alguno detalles arreglados
+- **Today:** Hice pruebas y test  de que todo este funcionando correctamente antes de la demo
+- **Blockers:** n/a.
+
+## Fabricio Javier Cordova Caceres 
+- **Yesterday:** Inicio de pruebas del dashborad 
+- **Today:** Test terminado y todo funciona con normalidad 
+- **Blockers:** n/a.
+
+## Camila Wara Fernandez Sandoval 
+- **Yesterday:** Continúe con el desarrollo de mi historia, sobre las cantidades del inventario 
+- **Today:** Comencé con las pruebas ya en el deployado si todo funcionaba correctamente 
+- **Blockers:** none
