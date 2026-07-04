@@ -1,4 +1,4 @@
-# Sprint 1: Daily Report - Team 2
+III# Sprint 1: Daily Report - Team 2
 
 ## 04/28/2026
 
@@ -616,3 +616,38 @@
 - **Today:** Particpare en la reunion.
 - **Blockers:** None.
 -
+
+## 02-07-2026
+
+### José Daniel Virreira Rufino
+- **Yesterday:** Me coordiné con William para seguir probando la aplicación y prepararnos para la demo final del viernes.
+- **Today:** Participaré en la demo mostrando el happy path como cierre del desarrollo del proyecto.
+- **Blockers:** None.
+
+### Efrain Peralta Felipe
+- **Yesterday:** Probe el happy path
+- **Today:** seguir revisando con otros datos.
+- **Blockers:** None.
+
+### Bruno Salcedo Cadiz
+- **Yesterday:** Probe el sistema en conjunto con el happy path
+- **Today:** Ayudar a mi compañeros preparando la demo
+- **Blockers:** None.
+
+### Jhoel Gustavo Aiza Arce
+- **Yesterday:** 
+  - Cierre del Sprint 5 y preparación de materiales para la retrospectiva.
+  - Revisión final del prototipo de guía interactiva y feedback recibido del equipo.
+- **Today:** 
+  - Participación en la demo final del proyecto.
+  - Apoyo en la presentación del happy path y cierre del desarrollo.
+- **Blockers:** None.
+
+### Adrián Said Andrade Medina
+- **Yesterday:** Revisé el sistema completo junto al equipo, ejecutando el happy path y verificando el comportamiento general antes de la demo.
+- **Today:** Participaré en la demo final apoyando la presentación del happy path y el cierre del desarrollo del proyecto.
+- **Blockers:** None.
+
+***
+
+# Fin del Desarrollo
