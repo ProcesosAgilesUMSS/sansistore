@@ -643,8 +643,11 @@ III# Sprint 1: Daily Report - Team 2
   - Apoyo en la presentación del happy path y cierre del desarrollo.
 - **Blockers:** None.
 
-
 ### Adrián Said Andrade Medina
 - **Yesterday:** Revisé el sistema completo junto al equipo, ejecutando el happy path y verificando el comportamiento general antes de la demo.
 - **Today:** Participaré en la demo final apoyando la presentación del happy path y el cierre del desarrollo del proyecto.
 - **Blockers:** None.
+
+***
+
+# Fin del Desarrollo
