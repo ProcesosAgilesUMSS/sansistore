@@ -633,3 +633,12 @@
 - **Yesterday:** Probe el sistema en conjunto con el happy path
 - **Today:** Ayudar a mi compañeros preparando la demo
 - **Blockers:** None.
+
+### Jhoel Gustavo Aiza Arce
+- **Yesterday:** 
+  - Cierre del Sprint 5 y preparación de materiales para la retrospectiva.
+  - Revisión final del prototipo de guía interactiva y feedback recibido del equipo.
+- **Today:** 
+  - Participación en la demo final del proyecto.
+  - Apoyo en la presentación del happy path y cierre del desarrollo.
+- **Blockers:** None.
