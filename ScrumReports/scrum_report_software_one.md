@@ -694,3 +694,71 @@ También realice pruebas funcionales en entorno local sobre el flujo completo de
 - **Yesterday:** Seguimiento del progreso, desarrollo y revisión de Pull Requests.
 - **Today:** Culminación y revisión de mis implementaciones, asegurando que estén pulidas para presentarlas en la demo.
 - **Blockers:** NONE
+
+------------------------------------------------------------------------------------------------------------------------------
+# 30/06/ 2026
+## Daily Reports - Team 6 SoftwareOne
+
+
+### Llanos Vega Juan Carlos
+- **Yesterday:**Revisé el bug #702 relacionado con la asignación de mensajeros en órdenes con estado “Listo”.
+- **Today:** Identifiqué que la funcionalidad se encontraba duplicada dentro del modal de detalle de la orden. Modifiqué el componente OrderActions.tsx para eliminar la opción obsoleta de asignación. También limpié el código y los elementos que ya no eran necesarios. 
+- **Blockers:** Ningún Problema.
+
+
+### Rodriguez Torrico Arnold Guery
+- **Yesterday:** Revisé el bug #700 sobre las etiquetas incorrectas en los botones del modal de orden con estado “Rechazado”. 
+- **Today:** Empecé a analizar el comportamiento del modal para identificar qué botones o etiquetas no correspondían con el estado de la orden. 
+- **Blockers:** Ninguno.
+
+
+### Pereira Fiorilo Oliver Do Santos
+- **Yesterday:** Revisé el bug #699 relacionado con el popup de filtros de estados de órdenes. 
+- **Today:** Empecé a verificar por qué el popup no se cerraba automáticamente al seleccionar un estado. Revisé el componente del filtro y el comportamiento al cambiar de estado. 
+- **Blockers:** Ninguno.
+
+
+### Paqui Rojas Aaron David
+- **Yesterday:**Analicé el origen del bug #701, revisando el flujo de datos y el estado del componente para identificar por qué el campo "Carnet" estaba recibiendo información cruzada o equivocada en la vista de detalles. 
+- **Today:**Ajusté el mapeo de las propiedades en el modal para garantizar que el "Carnet" renderice el valor exacto asociado al cliente. Aislé esta solución en una rama independiente, registré los cambios en el repositorio y ya dejé abierto el Pull Request para su respectiva revisión de código. 
+- **Blockers:**Sin impedimentos para avanzar. 
+
+
+### Gutiérrez Fuentes Alexander Raul
+- **Yesterday:** Realicé el triaje de todos los nuevos issues reportados en GitHub durante el sprint. Analicé cada ticket para validar si era un bug real (reproducible y con impacto en la funcionalidad) o si se trataba de un problema menor / error de usuario. Los clasifiqué y prioricé según su gravedad.
+- **Today:** Asigné los bugs validados a los miembros del equipo según su experiencia y carga de trabajo actual. Actualicé el tablero del sprint con las nuevas tareas y ajusté las prioridades para los días restantes.
+- **Blockers:** NONE
+
+------------------------------------------------------------------------------------------------------------------------------
+# 02/07/ 2026
+## Daily Reports - Team 6 SoftwareOne
+
+
+### Llanos Vega Juan Carlos
+- **Yesterday:** Realicé pruebas locales del bug #702 utilizando los emuladores de Firebase. 
+- **Today:** Verifiqué que el modal de una orden “Lista” ya no mostrará la opción de asignar mensajero. Separé mi cambio en una rama exclusiva para evitar incluir correcciones de otros bugs. Finalmente, subí el commit a GitHub y preparé el Pull Request para su revisión. 
+- **Blockers:** Ningún Problema.
+
+
+### Rodriguez Torrico Arnold Guery
+- **Yesterday:** Revisé el bug #700 relacionado con las etiquetas incorrectas en los botones del modal de orden cuando la orden se encontraba en estado “Rechazado”. 
+- **Today:** Identifiqué que el modal estaba mostrando acciones o textos que no correspondían al estado real de la orden. Ajusté la lógica de renderizado de los botones para que se muestren únicamente las opciones correctas según el estado “Rechazado” 
+- **Blockers:** Ningún problema. 
+
+
+### Pereira Fiorilo Oliver Do Santos
+- **Yesterday:** Revisé el bug #699 relacionado con el popup de filtros de estados de órdenes, el cual no se cerraba automáticamente después de seleccionar un estado. 
+- **Today:** Corregí el comportamiento del filtro para que el popup se cierre correctamente al elegir un estado. Verifiqué que el filtro siga aplicándose de forma adecuada y que la interacción del usuario sea más fluida. La tarea fue finalizada y marcada como completada dentro del sprint. 
+- **Blockers:** Ninguno.
+
+
+### Paqui Rojas Aaron David
+- **Yesterday:**Reproduje el ticket #699 en el entorno local y evalué la gestión de eventos del componente de filtros para detectar por qué no se estaba disparando la acción de ocultamiento al hacer clic. 
+- **Today:**Implementé la actualización de estado necesaria para forzar el cierre del popup inmediatamente después de que el usuario elige un estado de orden. Tras validar que la experiencia de usuario sea fluida, subí la corrección en una rama dedicada y generé el Pull Request. 
+- **Blockers:**Sin bloqueos. 
+
+
+### Gutiérrez Fuentes Alexander Raul
+- **Yesterday:** No quedaban tareas de desarrollo pendientes del sprint anterior. Todas mis historias asignadas y correcciones de bugs ya estaban completadas y verificadas en las sesiones de revisión. Aproveché el tiempo para documentar notas finales y asegurarme de que todo estuviera listo para el cierre del sprint.
+- **Today:** Realicé limpieza local ya que el sprint y todo el proyecto han terminado. Borré el repositorio local de mi PC porque ya está todo seguro en el repositorio remoto. También eliminé archivos temporales y dependencias que ya no uso para liberar espacio y mantener mi máquina ordenada.
+- **Blockers:** NONE
